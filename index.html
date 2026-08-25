@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ky">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Туулган күнүңүз менен, Мухаммад байке! 🎂</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pacifico&family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+      <div class="preloader-content">
+        <h2>Жүктөлүүдө...</h2>
+        <div class="loading-bar">
+          <div class="loading-progress" id="loadingProgress"></div>
+        </div>
+        <p class="loading-text" id="loadingText">Жүктөлүүдө... 0%</p>
+      </div>
+    </div>
+
+    <!-- Card Overlay -->
+    <div class="card-overlay" id="cardOverlay">
+      <div class="birthday-card" id="birthdayCard">
+        <!-- Front -->
+        <div class="card-front">
+          <div class="envelope-icon">💌</div>
+          <h1>Мухаммад байке</h1>
+          <p>Сизге арнаган кат бар...</p>
+        </div>
+        <!-- Back -->
+        <div class="card-back">
+          <h2>Кат сизге!</h2>
+          <p>Бул кат жүрөктөн чыгып,<br/>сизге жетет деп үмүттөнөм.</p>
+          <button class="open-btn" id="openBtn">Ачуу 🎉</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Timeline -->
+    <div class="timeline-container" id="timelineContainer">
+
+      <!-- Section 1 -->
+      <div class="section-one">
+        Бүгүн өзгөчө <span>күн!</span>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="section-two">
+        Бул күндү эч качан унута алмаспын...
+      </div>
+
+      <!-- Section 3 -->
+      <div class="section-three">
+        Себеби бүгүн...
+      </div>
+
+      <!-- Section 4 — Chat bubble -->
+      <div class="section-four">
+        <div class="text-box">
+          <p class="hbd-chatbox">Мухаммад байке, Сиздин туулган күнүңүз менен чын жүрөктөн куттуктайм! 🎉</p>
+          <div class="fake-btn">Жөнөтүү ✉️</div>
+        </div>
+      </div>
+
+      <!-- Section 5 — Messages -->
+      <div class="section-five">
+        <p class="idea-1">Мухаммад байке...</p>
+        <p class="idea-2">Сиз менин эң сыйлуу байkem 💛</p>
+        <p class="idea-3">Сиздин колдооңуз үчүн <strong>чоң рахмат!</strong></p>
+        <p class="idea-4">Ар дайым менин жанымда болгонуңуз үчүн ыраазымын 🙏</p>
+        <p class="idea-5">Сиз — менин күчүм!</p>
+        <p class="idea-6">
+          <span>2</span><span>3</span>
+        </p>
+      </div>
+
+      <!-- Section 6 — Photo & Wish -->
+      <div class="section-six">
+        <div style="position:relative; display:inline-block;">
+          <img
+            src="./img/muhammad.png"
+            class="profile-picture"
+            alt="Мухаммад байке"
+          />
+          <img src="./img/hat.svg" class="hat" alt="🎩" />
+        </div>
+        <div class="wish">
+          <h3 class="wish-hbd">Туулган күнүңүз менен!</h3>
+          <h5>Мухаммад байке, 23 жылга толгонуңуз куттуу болсун! 🎂</h5>
+        </div>
+      </div>
+
+      <!-- Section Cake -->
+      <div class="section-cake">
+        <h2 class="cake-title">Шамдарды үйлөп өчүрүңүз! 🎂</h2>
+        <div class="cake-wrapper">
+          <div class="realistic-cake" id="cake">
+            <span class="layer layer-top"></span>
+            <div class="icing"></div>
+            <span class="drip drip1"></span>
+            <span class="drip drip2"></span>
+            <span class="drip drip3"></span>
+            <span class="layer layer-middle"></span>
+            <span class="layer layer-bottom"></span>
+            <span class="plate"></span>
+          </div>
+        </div>
+        <p class="blow-instruction" id="blowInstruction">
+          🌬️ Шамдарды өчүрүү үчүн микрофонго үйлөңүз! 🌬️
+        </p>
+        <p class="blown-message" id="blownMessage">
+          Тилектериңиз аткарылсын! ✨🌟✨
+        </p>
+      </div>
+
+      <!-- Section 9 — Final -->
+      <div class="section-nine">
+        <p>Мухаммад байке, Сизди жакшы көрөм 💛</p>
+        <p>Ар дайым бактылуу болуңуз!</p>
+        <p>Сизди колдогону үчүн Аллага шүгүр! 🤲</p>
+        <p class="last-smile">🎉🎂🎈</p>
+        <p><a id="replay" href="#">Кайталоо 🔄</a></p>
+      </div>
+
+    </div>
+
+    <!-- Music -->
+    <audio id="bgMusic" loop>
+      <source src="./music/hbd.mpeg" type="audio/mpeg" />
+    </audio>
+
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+      <span id="musicIcon">🔊</span>
+    </div>
+
+    <script src="./script/index.js"></script>
+  </body>
+</html>
